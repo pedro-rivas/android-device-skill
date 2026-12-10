@@ -4,6 +4,8 @@ Lets Claude Code drive a **physical Android phone or tablet** plugged into your 
 
 It's plain [`adb`](https://developer.android.com/tools/adb): nothing is installed on the device except the app you're testing.
 
+For iPhones, see the companion skill [iphone-device-skill](https://github.com/pedro-rivas/iphone-device-skill).
+
 ## Install
 
 ```bash
